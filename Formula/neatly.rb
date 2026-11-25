@@ -1,9 +1,9 @@
 class Neatly < Formula
   desc "Suggests short names and folders for your downloads, on-device"
   homepage "https://github.com/alpozaydin/neatly"
-  url "https://github.com/alpozaydin/neatly/releases/download/v0.6.6/neatly-macos-arm64.tar.gz"
-  version "0.6.6"
-  sha256 "80dd7890e010e0a6ae6a1546517a61815b3587d22c74c34aa2cba3bde7c1e6b0"
+  url "https://github.com/alpozaydin/neatly/releases/download/v0.6.7/neatly-macos-arm64.tar.gz"
+  version "0.6.7"
+  sha256 "7d3344640e80ab0e0416ce86d3eab8bfc541f5a16d907c98cf03bd9d16c27606"
   license "MIT"
 
   depends_on arch: :arm64
